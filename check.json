@@ -1,0 +1,11 @@
+{
+  "command": [
+    "dotnet",
+    "bin/Debug/net8.0/App.dll"
+  ],
+  "expected": {
+    "liters": 3.13,
+    "kilograms": 5.01,
+    "bags": 3
+  }
+}

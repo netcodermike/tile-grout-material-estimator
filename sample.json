@@ -1,0 +1,12 @@
+{
+  "area_m2": 24,
+  "tile_mm": [
+    300,
+    600
+  ],
+  "joint_mm": 3,
+  "depth_mm": 8,
+  "density_kg_l": 1.6,
+  "waste_percent": 10,
+  "bag_kg": 2.5
+}
