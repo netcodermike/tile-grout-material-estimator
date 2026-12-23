@@ -20,3 +20,9 @@ Use rectangular tiles, uniformly spaced joints, fill depth and the product's mix
 ## Verify
 
 Run `python check.py` with Python 3.11 or newer after the build step when applicable. The check verifies the bundled scenario and confirms that an invalid input returns an error.
+
+## Report field `leftover_kg`
+
+Estimated surplus grout in kilograms after buying whole bags, rounded to two decimals.
+
+Every JSON object must have unique field names, including nested records.
